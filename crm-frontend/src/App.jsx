@@ -1,5 +1,7 @@
 import { useState } from "react";
-import HopDongPage from "./Page/HopDongPage.jsx";
+import HopDongPage from "./pages/HopDongPage.jsx";
+import BaoGiaPage from "./pages/BaoGiaPage.jsx";
+import BaoCaoPage from "./pages/BaoCaoPage.jsx";
 
 const menuItems = [
   { key: "dashboard", label: "Dashboard",  icon: "▦"  },
@@ -17,6 +19,8 @@ export default function App() {
   const renderPage = () => {
     switch (activePage) {
       case "hopdong": return <HopDongPage />;
+      case "baogias": return <BaoGiaPage />;
+      case "baocao": return <BaoCaoPage />;
       default:
         return (
             <div style={{
